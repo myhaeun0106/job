@@ -1,1 +1,1 @@
-https://lh3.googleusercontent.com/notebooklm/ANHLwAwSmlf7awmuhhfnUsoADx2RqRWfx833YrSK4tCPQnwFgd14GZEdGzD7HhBWKibcemBLg6_7dBcMdYaA4lTGUtuFnDJHJuilT8tsFudWkEJYlDOMqC4b-36bYDHDoLP2gebBFdmlZ-02cQVuz7GKFRUZMl3scMI=w2752-d-h1536-mp2?authuser=0
+<img src="https://lh3.googleusercontent.com/notebooklm/ANHLwAwSmlf7awmuhhfnUsoADx2RqRWfx833YrSK4tCPQnwFgd14GZEdGzD7HhBWKibcemBLg6_7dBcMdYaA4lTGUtuFnDJHJuilT8tsFudWkEJYlDOMqC4b-36bYDHDoLP2gebBFdmlZ-02cQVuz7GKFRUZMl3scMI=w2752-d-h1536-mp2?authuser=0" width="300">
