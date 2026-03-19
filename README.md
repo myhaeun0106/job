@@ -1,1 +1,1 @@
-https://notebooklm.google.com/notebook/e6060e8c-2953-4fd9-b999-3109326529b9
+https://lh3.googleusercontent.com/notebooklm/ANHLwAwSmlf7awmuhhfnUsoADx2RqRWfx833YrSK4tCPQnwFgd14GZEdGzD7HhBWKibcemBLg6_7dBcMdYaA4lTGUtuFnDJHJuilT8tsFudWkEJYlDOMqC4b-36bYDHDoLP2gebBFdmlZ-02cQVuz7GKFRUZMl3scMI=w2752-d-h1536-mp2?authuser=0
